@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+title: "skin-cancer-shortcuts: code and results for shortcuts and generalisation in skin cancer classifiers"
+authors:
+  - family-names: Bhoda
+    given-names: Yash
+    orcid: "https://orcid.org/0009-0009-5461-1791"
+version: 1.0.0
+date-released: 2026-12-06
+license: MIT
+repository-code: "https://github.com/bhodayasa/skin-cancer-shortcuts"
+keywords:
+  - skin cancer
+  - dermoscopy
+  - shortcut learning
+  - generalisation
+  - HAM10000
+  - PAD-UFES-20
+  - Grad-CAM
